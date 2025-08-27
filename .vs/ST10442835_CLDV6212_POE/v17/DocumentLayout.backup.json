@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\upload\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\order\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\customer\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:views\\order\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|c:\\users\\zainl\\onedrive\\desktop\\msa\\year 2\\semester 2\\cldv6212\\assignment p1\\st10442835_cldv6212_poe\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{B442F1BD-7D7E-4B44-AEDD-BD15F551988F}|ST10442835_CLDV6212_POE.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAFAAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T20:28:24.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T11:34:21.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Order\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Index.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Order\\Index.cshtml",
+              "RelativeToolTip": "Views\\Order\\Index.cshtml",
+              "ViewState": "AgIAAC0BAAAAAAAAAAAcwD8BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T11:23:11.586Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAE8AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T11:21:36.166Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Customer\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Index.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Customer\\Index.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Index.cshtml",
+              "ViewState": "AgIAAKcAAAAAAAAAAAAcwLkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T11:17:54.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAEwFwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T09:22:06.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-26T17:59:26.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAiwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T09:19:40.86Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAcwPAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T09:19:58.83Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Upload\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Upload\\Index.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Upload\\Index.cshtml",
+              "RelativeToolTip": "Views\\Upload\\Index.cshtml",
+              "ViewState": "AgIAAJgAAAAAAAAAAAAuwKAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T11:34:33.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-27T11:34:24.076Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAIBJwEoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T15:13:49.374Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Order\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Order\\Create.cshtml",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\Views\\Order\\Create.cshtml",
+              "RelativeToolTip": "Views\\Order\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-25T08:57:55.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\zainl\\OneDrive\\Desktop\\MSA\\Year 2\\Semester 2\\CLDV6212\\Assignment P1\\ST10442835_CLDV6212_POE\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAADZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-25T08:39:58.02Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
